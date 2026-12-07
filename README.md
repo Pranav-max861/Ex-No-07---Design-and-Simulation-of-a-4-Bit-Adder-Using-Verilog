@@ -99,9 +99,8 @@ endmodule
 
 
 ### Simulation Waveforms
-<img width="1841" height="985" alt="image" src="https://github.com/user-attachments/assets/93f2ec7b-3139-4546-adfd-fe53b1942660" />
 
-
+<img width="1600" height="984" alt="WhatsApp Image 2026-11-30 at 2 44 41 PM" src="https://github.com/user-attachments/assets/4a6ec7ce-e491-4b70-be5e-cbbd6284f99a" />
 
 
 
@@ -109,5 +108,3 @@ endmodule
 Successfully designed the 1-bit Full Adder and 4-bit Adder using Verilog HDL.
 Simulated the design using Synopsys VCS and verified the output.
 Observed correct addition functionality for all test cases.
-
-
